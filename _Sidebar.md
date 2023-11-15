@@ -3,12 +3,7 @@
   <h2>Glossary</h2>
   <h2>ATIX Support</h2>
 
- <details>
-   <summary>
-
-### Introduction
-
-   </summary>
+ <details> <summary open> <strong>Introduction</strong> </summary>
        <ul>
           <li><a href="orcharhino_Basics">orcharhino Basics</a></li>
        </ul>   
@@ -27,4 +22,6 @@
       <ul>
          <li><a href="https://github.com/namuict/abp/wiki/About this Documentation">About this Documentation</a></li>
       </ul>
+
  </details>
+
