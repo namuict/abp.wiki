@@ -1,5 +1,3 @@
-# **Imprint**
-
 `Address and registered office:
 
 ATIX Informationstechnologie und Consulting AG
