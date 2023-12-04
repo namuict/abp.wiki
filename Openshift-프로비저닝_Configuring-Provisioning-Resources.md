@@ -164,7 +164,7 @@ ABP에는 프로비저닝된 호스트의 운영 체제를 설치하는 데 사�
     
     Alma Linux 8의 경우 Alma Linux 8 for x86_64 - AppStream Kickstart x86_64 8 및 **Alma Linux 8 for x86_64 - BaseOS Kickstart x86_64 8** 리포지토리를 모두 추가해야 합니다.
     
-    연결이 끊긴 환경을 사용하는 경우 Alma Linux 바이너리 DVD에서 Kickstart 리포지토리를 가져와야 합니다. 자세한 내용은 *컨텐츠 관리*의 [킥스타트 리포지토리 가져오기](https://docs.ABP.com/or/docs/sources/guides/alma_linux/managing_content/managing_custom_file_type_content.html#Importing_Kickstart_Repositories_content-management)를 참조하십시오.
+    연결이 끊긴 환경을 사용하는 경우 Alma Linux 바이너리 DVD에서 Kickstart 리포지토리를 가져와야 합니다. 자세한 내용은 *컨텐츠 관리*의 [킥스타트 리포지토리 가져오기]를 참조하십시오.
     
 2. 킥스타트 저장소가 추가된 컨텐츠 보기의 새 버전을 게시하고 필요한 라이프사이클 환경으로 승격합니다. 자세한 내용은 콘텐츠 *관리*의 [콘텐츠 보기 관리를](https://docs.ABP.com/or/docs/sources/guides/alma_linux/managing_content/managing_content_views.html#Managing_Content_Views_content-management) 참조하십시오.
 3. 호스트를 만들 때 **Operating System(운영 체제**) 탭의 **Media Selection(미디어 선택**)에서 **Synced Content(동기화된 콘텐츠**) 확인란을 선택합니다.
@@ -181,7 +181,7 @@ ABP에는 프로비저닝된 호스트의 운영 체제를 설치하는 데 사�
 
 설치 매체를 사용하여 여러 호스트에 운영 체제를 설치할 때 다운로드 성능을 향상시키려면 가장 가까운 미러 또는 로컬 복사본을 가리키도록 설치 매체의 **경로를** 수정해야 합니다.
 
-ABP 관리 UI 대신 CLI를 사용하려면 [CLI 프로시저](https://docs.ABP.com/or/docs/sources/guides/alma_linux/provisioning_hosts/configuring_provisioning_resources.html#cli-adding-installation-media_provisioning)를 참조하십시오.
+ABP 관리 UI 대신 CLI를 사용하려면 [CLI 프로시저]를 참조하십시오.
 
 ***절차***
 
@@ -207,14 +207,8 @@ ABP 관리 UI 대신 CLI를 사용하려면 [CLI 프로시저](https://docs.ABP
 5. Organizations(**조직**) 및 **Locations(위치**) 탭을 클릭하여 프로비저닝 컨텍스트를 변경합니다. ABP Server는 설정된 프로비저닝 컨텍스트에 설치 매체를 추가합니다.
 6. **Submit(제출**)을 클릭하여 설치 매체를 저장합니다.
 
-|  | ATIX AG는 설치 미디어용 파일 저장소를 제공합니다. 로컬 설치 미디어를 사용하여 연결이 끊긴 환경에서 호스트를 프로비저닝하도록 동기화할 수 있습니다. 업스트림 URL 목록은 ATIX 서비스 포털에서 https://atixservice.zendesk.com/hc/de/articles/7044086506908 참조하세요.
-ATIX AG는 파일 저장소로 다음과 같은 설치 미디어를 제공합니다.
-• 데비안 9
-• 데비안 10
-• 데비안 11
-• 우분투 18.04
-• 우분투 20.04 |
-| --- | --- |
+| ABP는 설치 미디어용 파일 저장소를 제공합니다. 로컬 설치 미디어를 사용하여 연결이 끊긴 환경에서 호스트를 프로비저닝하도록 동기화할 수 있습니다. |
+
 
 ***CLI 절차***
 
@@ -232,7 +226,7 @@ ATIX AG는 파일 저장소로 다음과 같은 설치 미디어를 제공합니
 
 파티션 테이블은 ABP 서버가 새 호스트에서 사용 가능한 디스크를 구성하는 방법을 정의하는 템플리트 유형입니다. 파티션 테이블은 프로비저닝 템플릿과 동일한 ERB 구문을 사용합니다. ABP에는 를 포함하여 사용할 기본 파티션 테이블 집합이 포함되어 있습니다. 파티션 테이블 항목을 편집하여 선호하는 파티션 구성표를 구성하거나 파티션 테이블 항목을 만들어 운영 체제 항목에 추가할 수도 있습니다.`Kickstart default`
 
-ABP 관리 UI 대신 CLI를 사용하려면 [CLI 프로시저](https://docs.ABP.com/or/docs/sources/guides/alma_linux/provisioning_hosts/configuring_provisioning_resources.html#cli-creating-partition-tables_provisioning)를 참조하십시오.
+ABP 관리 UI 대신 CLI를 사용하려면 [CLI 프로시저]를 참조하십시오.
 
 ***절차***
 
@@ -546,6 +540,3 @@ ABP는 다음 가상화 플랫폼에서 noVNC 사용을 지원합니다.
 | 운영 체제 수준 매개 변수 | 운영 체제> 호스트 |
 | 호스트 그룹 수준 매개 변수 | > 호스트 그룹 구성 |
 | 호스트 매개 변수 | 호스트 > 모든 호스트 |
-
-|  | 이 페이지의 텍스트와 삽화는 https://creativecommons.org/licenses/by-sa/3.0/("CC-BY-SA") 라이선스에 따라 https://atix.de/의 라이선스를 받았습니다. 이 페이지에는 동일한 https://github.com/theforeman/foreman-documentation/blob/master/guides/LICENSE를 사용하는 https://github.com/theforeman/foreman-documentation 텍스트도 포함되어 있습니다. |
-| --- | --- |
